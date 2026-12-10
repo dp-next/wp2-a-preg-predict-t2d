@@ -108,7 +108,7 @@ flowchart TD
 - question: is it better to present summary baseline characteristics for all pregnancies (cohort identified) or restrict to unique individuals - inclined to say the first
 
   | Variable | N= total no of pregnancies recorded | N(%) of data missing |
-  |----|----|----|
+  |------------------------|------------------------|------------------------|
   | Age |  |  |
   | BMI (kg/m2) |  |  |
   | BMI |  |  |
@@ -133,7 +133,52 @@ flowchart TD
   | Baby length (cm) |  |  |
   | Baby weight (grams) |  |  |
   | Head circumference (?) |  |  |
-  |  |  |  |
+
+Fig.2: Trends of T2 risk factors by calendar year
+
+(some of these can go in supplementary?)
+
+- Age at first delivery (or pregnancy? I believe all these pregnancies resulted in delivery) 
+
+<!-- -->
+
+- BMI (by groups or continuous?)
+
+<!-- -->
+
+- Smoking
+
+<!-- -->
+
+- Diagnoses of PMOS (prevalence)
+
+<!-- -->
+
+- Diagnoses of GDM
+
+<!-- -->
+
+- Pre-Eclampsia and Eclampsia
+
+<!-- -->
+
+- Birth weight and length (
+
+<!-- -->
+
+- Parity  
+
+<!-- -->
+
+- Delivery mode types (when cleaned by Hjalte)
+
+Fig 3: Incidence of T2 over time
+
+Calendar trends -T2 incidence post birth
+
+Fig 4: Incidence of T2 by Socioeconomic Status/Ethnicity (could also be the same as fig 3?)
+
+Fig 5: Map of DK with IR of T2 10 years following delivery
 
 ------------------------------------------------------------------------
 
