@@ -108,7 +108,7 @@ flowchart TD
 - question: is it better to present summary baseline characteristics for all pregnancies (cohort identified) or restrict to unique individuals - inclined to say the first
 
   | Variable | N= total no of pregnancies recorded | N(%) of data missing |
-  |------------------------|------------------------|------------------------|
+  |----|----|----|
   | Age |  |  |
   | BMI (kg/m2) |  |  |
   | BMI |  |  |
