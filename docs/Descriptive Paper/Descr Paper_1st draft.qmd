@@ -65,6 +65,8 @@ BMI:
 
 Diagnoses of GDM, Pre-Eclampsia/Eclampsia and PMOS
 
+Incidence rates: using cox regression
+
 Statistical model
 
 This model is aimed at predicting the the 10 year risk of type 2 diabetes. All models will be incorporated into a super learner which will select the best performing model using cross-validation based on the Brier score. (citation)
