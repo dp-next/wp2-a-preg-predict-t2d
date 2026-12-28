@@ -87,7 +87,7 @@ flowchart TD
     classDef dummy fill:none,stroke:none;
 
     %% Main Cohort Flow
-    A["Step 1: Total no of pregnancies identified in the MFR <br/> (n = 357335 (of which 76.75% (274244) unique individuals))"]:::box
+    A["Step 1: Total no of pregnancies identified in the MFR <br/> (n = 364555 (of which 76.54% (279030) unique individuals))"]:::box
     B["Step 2: Eligible population <br/> (n = 332086)"]:::box
     C["Step 3: Final study cohort <br/> (n = X)"]:::box
 
@@ -96,7 +96,7 @@ flowchart TD
     J2(( )):::dummy
 
     %% Exclusion Boxes
-    E1["Excluded (n = 25239): <br/> No recorded date of birth (n = 4542) <br/> No BMI data (n = 11282) <br/> Diabetes diagnosis before birth (n = 1971) <br/> Havent lived in Denmark for at least one year (n = 7444)"]:::box
+    E1["Excluded (n = 32469): <br/> No recorded date of birth (n = 11772) <br/> No BMI data (n = 11282) <br/> Diabetes diagnosis before birth (n = 1971) <br/> Havent lived in Denmark for at least one year (n = 7444)"]:::box
     E2["Excluded (n = X): <br/> Reason 1 (n = X) <br/> Reason 2 (n = X)"]:::box
 
     %% Connections
